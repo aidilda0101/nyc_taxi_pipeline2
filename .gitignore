@@ -1,0 +1,43 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Data (большие файлы, скачиваются скриптом 01)
+data/raw/*.parquet
+data/raw/*.csv
+data/*.parquet
+data/*.csv
+
+# OS / editor junk
+.DS_Store
+*.swp
+
+# ClickHouse server runtime data (if run from this directory)
+access/
+metadata/
+preprocessed_configs/
+store/
+status
+uuid
+error.txt
+flags/
+format_schemas/
+tmp/
+user_files/
+
+# ClickHouse server runtime data (if run from this directory)
+access/
+metadata/
+preprocessed_configs/
+store/
+status
+uuid
+error.txt
+flags/
+format_schemas/
+tmp/
+user_files/
