@@ -3,6 +3,9 @@
 __pycache__/
 *.pyc
 
+#Jupyter 
+.ipynb_checkpoints/
+
 # Secrets
 .env
 
@@ -29,15 +32,3 @@ format_schemas/
 tmp/
 user_files/
 
-# ClickHouse server runtime data (if run from this directory)
-access/
-metadata/
-preprocessed_configs/
-store/
-status
-uuid
-error.txt
-flags/
-format_schemas/
-tmp/
-user_files/
